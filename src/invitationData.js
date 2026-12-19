@@ -14,6 +14,12 @@ export const INVITATION_DATA = {
   // 📸 قسم الصور (جميع الصور موجودة في مجلد public ويمكن استبدالها وتغييرها بسهولة)
   // =========================================================================
   images: {
+    // صور معرض الصور
+    gallery1: "/gallery1.jpg",
+    gallery2: "/gallery2.jpg",
+    gallery3: "/gallery3.jpg",
+    gallery4: "/gallery4.jpg",
+
     // 1. صورة الظرف الملكي (شاشة البداية)
     envelope: "/envelope.png",
 

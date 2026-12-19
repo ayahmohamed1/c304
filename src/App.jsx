@@ -7,6 +7,13 @@ export default function App() {
   const [doves, setDoves] = useState([]);
   const [countdown, setCountdown] = useState({ days: '00', hours: '00', minutes: '00', seconds: '00' });
 
+  const galleryPhotos = [
+    { id: 1, src: INVITATION_DATA.images.gallery1, alt: "صورة من معرض الحفل 1" },
+    { id: 2, src: INVITATION_DATA.images.gallery2, alt: "صورة من معرض الحفل 2" },
+    { id: 3, src: INVITATION_DATA.images.gallery3, alt: "صورة من معرض الحفل 3" },
+    { id: 4, src: INVITATION_DATA.images.gallery4, alt: "صورة من معرض الحفل 4" },
+  ];
+
   // RSVP Form State
   const [rsvpName, setRsvpName] = useState('');
   const [rsvpMessage, setRsvpMessage] = useState('');
@@ -245,6 +252,25 @@ export default function App() {
               <div className="person-block">
                 <h2 className="person-title-script">{INVITATION_DATA.bride.name}</h2>
                 <span className="person-role-tag">{INVITATION_DATA.bride.subtitle}</span>
+              </div>
+            </section>
+
+            {/* CHIC DIVIDER */}
+            <div className="chic-divider">
+              <span className="divider-line"></span>
+              <span className="divider-diamond"></span>
+              <span className="divider-line"></span>
+            </div>
+
+            {/* 4. PHOTO GALLERY (4 PHOTOS) */}
+            <section className="photo-gallery-section">
+              <h4 className="gallery-section-title">PHOTO GALLERY</h4>
+              <div className="gallery-collage-grid gallery-four-grid" dir="rtl">
+                {galleryPhotos.map(photo => (
+                  <div key={photo.id} className="collage-photo-card">
+                    <img src={photo.src} alt={photo.alt} />
+                  </div>
+                ))}
               </div>
             </section>
 
